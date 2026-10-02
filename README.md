@@ -8,9 +8,14 @@
 SafeChat is an AI-powered child online safety prototype designed to identify potentially harmful online behavioral patterns and provide parents with actionable safety alerts while protecting private conversations.
 
 > **"SafeChat doesn't expose private conversations. It turns safety-relevant patterns into actionable safety signals."**
+----
 
----
+🌐 Live Demo
+-----
+🚀 Try SafeChat :
 
+
+----
 ## 📌 Problem Statement
 
 Children may face online risks such as:
