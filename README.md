@@ -1,3 +1,6 @@
+## 🚀 Live Demo
+(Safe-Chat:()
+
 # 🛡️ SafeChat
 
 ### Privacy-Preserving AI for Child Online Safety
@@ -139,11 +142,6 @@ Parent Guidance
 # SafeChat
 
 Privacy-preserving AI for child online safety, risk detection, alerts, and parent guidance.
-
-## 🚀 Live Demo
-
-👉 [Open SafeChat Live Demo]
-(safechat-charanya-2026.netlify.app)
 
 ## 💡 About
 
