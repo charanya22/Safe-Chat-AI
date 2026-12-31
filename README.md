@@ -1,5 +1,5 @@
 ## 🚀 Live Demo
-(Safe-Chat:()
+https://aistudio.google.com/apps/999c26d8-dda9-4286-9119-26438f4f865a?showPreview=true
 
 # 🛡️ SafeChat
 
